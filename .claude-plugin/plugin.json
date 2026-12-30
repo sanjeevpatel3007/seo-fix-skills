@@ -1,0 +1,10 @@
+{
+  "name": "seo-fix-skills",
+  "description": "Five skills that fix common SEO problems in your website's code: low clicks, titles and descriptions, broken links, image alt text, and pages missing from Google.",
+  "version": "1.0.0",
+  "author": { "name": "Sanjeev Patel" },
+  "homepage": "https://github.com/sanjeevpatel3007/seo-fix-skills",
+  "repository": "https://github.com/sanjeevpatel3007/seo-fix-skills",
+  "license": "MIT",
+  "keywords": ["seo", "search-console", "meta-description", "broken-links", "alt-text"]
+}

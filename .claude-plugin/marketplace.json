@@ -1,0 +1,12 @@
+{
+  "name": "seo-fix-skills",
+  "description": "Small skills that each fix one SEO problem",
+  "owner": { "name": "Sanjeev Patel" },
+  "plugins": [
+    {
+      "name": "seo-fix-skills",
+      "source": "./",
+      "description": "Five skills that fix common SEO problems in your website's code"
+    }
+  ]
+}
